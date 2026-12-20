@@ -1,6 +1,6 @@
 # Привет, я Ленар 👋
 
-**Fullstack-разработчик: Python (backend) + React / Next.js (frontend).**
+**Fullstack-разработчик: Python и Go (backend) + React / Next.js (frontend).**
 
 Делаю продукты целиком — от API и базы данных до интерфейса, интеграций с платежами и деплоя на VPS.
 Люблю задачи, где нужно довести фичу до рабочего состояния: продумать модель данных, написать эндпоинты, собрать удобный UI и выкатить в прод.
@@ -18,10 +18,10 @@
 `TypeScript` · `React 18/19` · `Next.js 14/16 (App Router)` · `Tailwind CSS` · `Framer Motion` · `React Hook Form` + `Zod` · `zustand` · `next-intl` · `PWA (Serwist)`
 
 **Backend**
-`Python 3.12` · `FastAPI` · `Flask` · `SQLAlchemy (async)` · `APScheduler` · `aiogram` / `Telethon` · `Pydantic`
+`Python 3.12` · `Go (stdlib, go:embed)` · `FastAPI` · `Flask` · `SQLAlchemy (async)` · `APScheduler` · `aiogram` / `Telethon` · `Pydantic`
 
 **Данные и инфраструктура**
-`PostgreSQL` · `SQLite` · `Supabase` · `Firebase` · `Docker Compose` · `Caddy` · `Nginx` · `VPS / Linux`
+`PostgreSQL` · `SQLite` · `Upstash Redis` · `Supabase` · `Firebase` · `Docker Compose` · `Caddy` · `Nginx` · `VPS / Linux`
 
 **Интеграции**
 `ЮKassa` · `Telegram Stars` · `WaveSpeedAI` · `REST / Webhooks`
@@ -34,6 +34,11 @@
 Сервис апскейла видео (480p → 1080p / 2K / 4K): личный кабинет, внутренний баланс, промокоды, рефералы, платежи, админ-панель и асинхронная очередь обработки.
 **Стек:** FastAPI · SQLAlchemy (async) · Next.js 16 · React 19 · Docker Compose · Caddy · ЮKassa.
 > Витрина продукта со скриншотами; исходный код — в приватном репозитории.
+
+### [regatta-go](https://github.com/lerx11/regatta-go) — «Ветер у марины»
+Сервис записи на парусные тренировки: прогноз ветра и порывов по часам на 10+ акваториях (Open-Meteo, шкала Бофорта), заявка на выход, кабинет клуба с переносом и отменой тренировок, уведомления в Telegram и журнал статей. Один бинарник на Go отдаёт API, статику и HTML-страницы.
+**Стек:** Go (stdlib, `go:embed`) · Upstash Redis (Lua-скрипт на последнее место) · Open-Meteo · Telegram Bot API · Docker · Vercel.
+> [Живое демо](https://regatta-go.vercel.app) — расписание выходов и кабинет клуба `/club`.
 
 ### [command-center](https://github.com/lerx11/command-center)
 Личный командный центр: фокус на задачах, планирование дня, привычки.
